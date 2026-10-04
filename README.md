@@ -23,28 +23,81 @@
 <!--[![OOP badge](https://github.com/Innocentsax/Innocentsax/blob/main/OOP%20badge%20Award.png)](https://www.educative.io/assessments/object-oriented-programming-in-java)[![Algo_badge](https://github.com/Innocentsax/Innocentsax/blob/main/Screenshot%202023-09-02%20at%2010.49.37%20PM.png)](https://www.educative.io/assessments/data-structures-and-algorithms-fundamentals) -->
 
 
-### 🚀 About Me
-I am a **Senior Software Engineer** specializing in high-scale backend architectures and Fintech solutions. Currently, I lead technical implementations at **Accenture**, managing systems that process **5M+ daily transactions** for global banking partners. I am passionate about **Distributed Systems**, **JVM Performance Tuning**, and **Clean Architecture**.
+## 🚀 About Me
 
-- 🔭 **Currently Building:** High-performance payment gateways and secure identity services.
-- 🌱 **Deep Diving:** Advanced Cloud-Native patterns and Go-lang.
-- ⚡ **Fun Fact:** When I'm not debugging microservices, I'm likely playing the saxophone or exploring the latest in FinTech innovation.
+I'm a **Lead Software Engineer** with 6+ years of experience in software engineering, specializing in **Java, Spring Boot, distributed systems, microservices, and financial technology**.
+
+Currently, I'm working at **Nomura in Tokyo, Japan**, within Prime IT / Equity Finance, contributing to enterprise technology solutions in the capital markets domain.
+
+My engineering experience spans backend development, API design, payment systems, secure integrations, database optimization, and cloud-native application development. I enjoy solving complex engineering challenges, designing scalable systems, and building reliable software that supports critical business operations.
+
+- 💼 **Current Role:** Lead Software Engineer at Nomura
+- 📍 **Location:** Tokyo, Japan 🇯🇵
+- 💻 **Specialization:** Java, Spring Boot, Microservices & Distributed Systems
+- 🏦 **Domain Expertise:** Banking, FinTech, Payments & Capital Markets
+- 🏗️ **Architecture:** Event-Driven Architecture, REST APIs & Enterprise Systems
+- ☁️ **DevOps:** Docker, Kubernetes, CI/CD & Cloud Technologies
+- 🤖 **Interests:** AI Engineering, System Design & Cloud-Native Development
+- 🎷 **Fun Fact:** Outside software engineering, I'm a passionate saxophone player.
 
 ---
 
-### 🛠️ Tech Stack & Tools
-<p align="left">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white" />
+## 🛠️ Technical Skills
+
+### Backend Development
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Microservices-007396?style=for-the-badge" />
+</p>
+
+### Databases & Messaging
+<p>
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" />
+</p>
+
+### Cloud, DevOps & Infrastructure
+<p>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
-  <br>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
-  <img src="https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
+  <img src="https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+</p>
+
+### Frontend & Development Tools
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
   <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" />
 </p>
+
+---
+
+## 💼 Areas of Expertise
+
+- **Backend Engineering:** Building enterprise-grade backend services using Java, Spring Boot and Hibernate.
+- **Microservices Architecture:** Designing modular, scalable services and RESTful APIs.
+- **Financial Technology:** Developing and supporting financial applications, payment integrations and banking systems.
+- **Capital Markets Technology:** Engineering solutions for financial markets and equity finance platforms.
+- **Event-Driven Systems:** Working with messaging, asynchronous processing and distributed architectures.
+- **Database Engineering:** Relational database design, query optimization and data persistence.
+- **Cloud & DevOps:** Containerization, CI/CD automation and cloud-native infrastructure.
+- **Security:** Secure API development, authentication, authorization and application security.
 
 ---
 
@@ -78,9 +131,6 @@ I am a **Senior Software Engineer** specializing in high-scale backend architect
 
 ---
 -->
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
-</p>
 
 
 ## My Portfolio 👇
@@ -117,35 +167,64 @@ I am a **Senior Software Engineer** specializing in high-scale backend architect
 <br clear='all'/>
 
 
-<h3 align="left">Languages and Tools:</h3>
+## 💻 Languages and Tools
 
-<p align="left" style="white-space: nowrap; overflow-x: auto;">
-  <a href="https://www.java.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40"/></a>
-  <a href="https://spring.io/" target="_blank"><img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" width="40"/></a>
-  <a href="https://hibernate.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/hibernate/hibernate-original.svg" width="40"/></a>
-  <a href="https://maven.apache.org/" target="_blank"><img src="https://www.vectorlogo.zone/logos/apache_maven/apache_maven-icon.svg" width="40"/></a>
-
-  <a href="https://www.postgresql.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" width="40"/></a>
-  <a href="https://www.mysql.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="40"/></a>
-  <a href="https://www.mongodb.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="40"/></a>
-  <a href="https://redis.io/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" width="40"/></a>
-
-  <a href="https://www.docker.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="40"/></a>
-  <a href="https://kubernetes.io/" target="_blank"><img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" width="40"/></a>
-  <a href="https://aws.amazon.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="40"/></a>
-  <a href="https://www.jenkins.io/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jenkins/jenkins-original.svg" width="40"/></a>
-
-  <a href="https://kafka.apache.org/" target="_blank"><img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" width="40"/></a>
-
-  <a href="https://grafana.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/grafana/grafana-original.svg" width="40"/></a>
-  <a href="https://prometheus.io/" target="_blank"><img src="https://www.vectorlogo.zone/logos/prometheusio/prometheusio-icon.svg" width="40"/></a>
-
-  <a href="https://git-scm.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40"/></a>
-  <a href="https://www.linux.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="40"/></a>
+### Programming Languages
+<p align="left">
+  <a href="https://www.java.com/" target="_blank"><img src="https://skillicons.dev/icons?i=java" width="45" alt="Java" /></a>
+  <a href="https://www.javascript.com/" target="_blank"><img src="https://skillicons.dev/icons?i=javascript" width="45" alt="JavaScript" /></a>
+  <a href="https://www.python.org/" target="_blank"><img src="https://skillicons.dev/icons?i=python" width="45" alt="Python" /></a>
+  <a href="https://go.dev/" target="_blank"><img src="https://skillicons.dev/icons?i=go" width="45" alt="Go" /></a>
 </p>
 
+### Backend Development
+<p align="left">
+  <a href="https://spring.io/projects/spring-boot" target="_blank"><img src="https://skillicons.dev/icons?i=spring" width="45" alt="Spring Boot" /></a>
+  <a href="https://hibernate.org/" target="_blank"><img src="https://skillicons.dev/icons?i=hibernate" width="45" alt="Hibernate" /></a>
+  <a href="https://nodejs.org/" target="_blank"><img src="https://skillicons.dev/icons?i=nodejs" width="45" alt="Node.js" /></a>
+  <a href="https://graphql.org/" target="_blank"><img src="https://skillicons.dev/icons?i=graphql" width="45" alt="GraphQL" /></a>
+</p>
+
+### Frontend Development
+<p align="left">
+  <a href="https://react.dev/" target="_blank"><img src="https://skillicons.dev/icons?i=react" width="45" alt="React" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank"><img src="https://skillicons.dev/icons?i=html" width="45" alt="HTML5" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank"><img src="https://skillicons.dev/icons?i=css" width="45" alt="CSS3" /></a>
+</p>
+
+### Databases & Messaging
+<p align="left">
+  <a href="https://www.postgresql.org/" target="_blank"><img src="https://skillicons.dev/icons?i=postgres" width="45" alt="PostgreSQL" /></a>
+  <a href="https://www.mysql.com/" target="_blank"><img src="https://skillicons.dev/icons?i=mysql" width="45" alt="MySQL" /></a>
+  <a href="https://www.mongodb.com/" target="_blank"><img src="https://skillicons.dev/icons?i=mongodb" width="45" alt="MongoDB" /></a>
+  <a href="https://redis.io/" target="_blank"><img src="https://skillicons.dev/icons?i=redis" width="45" alt="Redis" /></a>
+  <a href="https://kafka.apache.org/" target="_blank"><img src="https://skillicons.dev/icons?i=kafka" width="45" alt="Apache Kafka" /></a>
+</p>
+
+### Cloud, DevOps & Infrastructure
+<p align="left">
+  <a href="https://aws.amazon.com/" target="_blank"><img src="https://skillicons.dev/icons?i=aws" width="45" alt="AWS" /></a>
+  <a href="https://www.docker.com/" target="_blank"><img src="https://skillicons.dev/icons?i=docker" width="45" alt="Docker" /></a>
+  <a href="https://kubernetes.io/" target="_blank"><img src="https://skillicons.dev/icons?i=kubernetes" width="45" alt="Kubernetes" /></a>
+  <a href="https://www.jenkins.io/" target="_blank"><img src="https://skillicons.dev/icons?i=jenkins" width="45" alt="Jenkins" /></a>
+  <a href="https://github.com/features/actions" target="_blank"><img src="https://skillicons.dev/icons?i=githubactions" width="45" alt="GitHub Actions" /></a>
+  <a href="https://www.terraform.io/" target="_blank"><img src="https://skillicons.dev/icons?i=terraform" width="45" alt="Terraform" /></a>
+  <a href="https://www.linux.org/" target="_blank"><img src="https://skillicons.dev/icons?i=linux" width="45" alt="Linux" /></a>
+</p>
+
+### Build, Testing & Collaboration Tools
+<p align="left">
+  <a href="https://maven.apache.org/" target="_blank"><img src="https://skillicons.dev/icons?i=maven" width="45" alt="Maven" /></a>
+  <a href="https://git-scm.com/" target="_blank"><img src="https://skillicons.dev/icons?i=git" width="45" alt="Git" /></a>
+  <a href="https://github.com/" target="_blank"><img src="https://skillicons.dev/icons?i=github" width="45" alt="GitHub" /></a>
+  <a href="https://www.postman.com/" target="_blank"><img src="https://skillicons.dev/icons?i=postman" width="45" alt="Postman" /></a>
+  <a href="https://www.jetbrains.com/idea/" target="_blank"><img src="https://skillicons.dev/icons?i=idea" width="45" alt="IntelliJ IDEA" /></a>
+  <a href="https://code.visualstudio.com/" target="_blank"><img src="https://skillicons.dev/icons?i=vscode" width="45" alt="VS Code" /></a>
+  <a href="https://www.atlassian.com/software/jira" target="_blank"><img src="https://skillicons.dev/icons?i=jira" width="45" alt="Jira" /></a>
+</p>
 <!-- <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=innocentsax&show_icons=true&locale=en&layout=compact" alt="innocentsax" /></p>
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=innocentsax&show_icons=true&locale=en" alt="innocentsax" /></p> -->
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=innocentsax&" alt="innocentsax" /></p>
+
